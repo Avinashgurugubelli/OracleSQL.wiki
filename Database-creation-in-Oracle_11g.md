@@ -57,8 +57,10 @@ Wait for installation, until it reaches 100%.
 ![18](https://github.com/Avinashgurugubelli/OracleSQL/blob/master/Notes/docs/images/db_creation/18.png)
 
 **Step 7:**  Now open new command prompt and type
-   set oracle_sid = sampleDB 
-   Note:  sampleDB  - is the name I have given while creation, provide your database name here.
+
+      set oracle_sid = sampleDB
+
+      Note:  sampleDB  - is the name I have given while creation, provide your database name here.
 
 **Step 8:** Now type _sqlplus/nolog_ in the same command prompt.
    Run the below commands:
